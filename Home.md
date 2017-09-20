@@ -17,9 +17,13 @@ In this session, we will learn
 -Update and object via Edit View
 
 -Delete an Item via Delete View.
+
 -Write HttpPost Create API method.
+
 -Write Httppost Edit API method.
+
 -Write HttpPost Delete API method.
+
 -SmartIT DebugTraceHelper tool
 
 - A lab exercise for you to demonstrate what have you learned from this training material to create your own Employee CRUD operation using EmployeeRepository included in this training material.
